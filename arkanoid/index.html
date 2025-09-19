@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arkanoid game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="../index.html" class="back-button">atras</a>
+    <div id="game-container">
+        <div id="title-container"></div>
+        <canvas></canvas>
+    </div>
+
+    <img hidden id="sprite" src="./sprite.png.png" alt="">
+    <img hidden id="bricks" src="./bricks.png.png" alt="">
+
+    <div id="modal" class="modal-overlay">
+        <div class="modal">
+            <button id="startButton">Iniciar Juego</button>
+        </div>
+    </div>
+
+    <script src="title.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

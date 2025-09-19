@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahorcado</title>
+    <link rel="stylesheet" href="http://fonts.cdnfonts.com/css/sf-pixelate">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="../index.html" class="back-button">atras</a>
+    <h1>Ahorcado Pixel</h1>
+    <div>
+        <canvas id="canvas"></canvas>
+        <div id="usedLetters"></div>
+    </div>
+    <div id="wordContainer"></div>
+    <button id="startButton">START</button>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <p id="modal-message"></p>
+            <button id="restartButton">Jugar de nuevo</button>
+        </div>
+    </div>
+
+    <div id="used-letter-modal" class="modal">
+        <div class="modal-content">
+            <p>Ya has usado esta letra.</p>
+            <button id="used-letter-close-button">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="palabras.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

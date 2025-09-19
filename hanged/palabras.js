@@ -1,0 +1,1 @@
+const words = ['carne', 'mesa', 'computadora', 'programacion', 'javascript','hotel','telefono','ciudad','pais','continente','computadora','tenedor','raton','teclado','pantalla','silla','libro','cuaderno','lapiz','papel']
